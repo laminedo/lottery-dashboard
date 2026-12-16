@@ -1,5 +1,19 @@
 [
  {
+  "draw_date": "2026-12-15",
+  "winning_numbers": [
+   10,
+   22,
+   24,
+   58,
+   60
+  ],
+  "bonus_numbers": [
+   6
+  ],
+  "jackpot_amount": "N/A"
+ },
+ {
   "draw_date": "2026-12-11",
   "winning_numbers": [
    10,
