@@ -1,30 +1,30 @@
 {
- "generatedAt": "2027-01-01T14:37:24+0000",
+ "generatedAt": "2027-01-02T13:09:21+0000",
  "syncStatus": "active",
  "games": {
   "mega": {
-   "draws": 2570,
-   "newest": "2026-12-29",
-   "addedThisSync": 0,
-   "lastSync": "2027-01-01T14:37:24+0000"
+   "draws": 2571,
+   "newest": "2027-01-01",
+   "addedThisSync": 1,
+   "lastSync": "2027-01-02T13:09:21+0000"
   },
   "powerball": {
    "draws": 2045,
    "newest": "2026-12-30",
    "addedThisSync": 0,
-   "lastSync": "2027-01-01T14:37:24+0000"
+   "lastSync": "2027-01-02T13:09:21+0000"
   },
   "hit5": {
-   "draws": 4279,
-   "newest": "2026-12-31",
+   "draws": 4280,
+   "newest": "2027-01-01",
    "addedThisSync": 1,
-   "lastSync": "2027-01-01T14:37:24+0000"
+   "lastSync": "2027-01-02T13:09:21+0000"
   },
   "walotto": {
    "draws": 5156,
    "newest": "2026-12-30",
    "addedThisSync": 0,
-   "lastSync": "2027-01-01T14:37:24+0000"
+   "lastSync": "2027-01-02T13:09:21+0000"
   }
  }
 }
